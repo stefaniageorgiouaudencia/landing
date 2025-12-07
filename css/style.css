@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap");
+@import url("components/container.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+@import url("components/avatar.css");
+@import url("components/navbar.css");
+@import url("components/form.css");
+@import url("components/sidebar.css");
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background-color: #f5f2eb;
+  color: #3e3a2d;
+}
+
+footer {
+  text-align: center;
+  background-color: #d4c5a1;
+  color: #3e3a2d;
+  padding: 20px;
+  font-size: 0.9rem;
+  border-top: 4px solid #b49d79;
+}
+
+@media (max-width: 1024px) {
+  .main-container { flex-direction: column; padding: 20px; }
+  .sidebar { max-width: 100%; margin-bottom: 30px; }
+}
+
+@media (max-width: 768px) {
+  .navbar { flex-direction: column; align-items: flex-start; }
+  .nav-links { flex-direction: column; gap: 10px; }
+  .cards { justify-content: center; }
+}
+
+@media (max-width: 768px) {
+  .main-container {
+    flex-direction: column;
+  }
+  .sidebar {
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+}

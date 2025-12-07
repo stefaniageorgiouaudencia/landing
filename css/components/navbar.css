@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background-color: #b49d79;
+  padding: 15px 40px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fffdf8;
+  font-weight: 500;
+}
+
+.nav-links li:last-child a,
+.nav-links li:nth-last-child(2) a {
+  border: 1px solid #fffdf8;
+  padding: 5px 12px;
+  border-radius: 5px;
+}
+
+.nav-links li:last-child a:hover,
+.nav-links li:nth-last-child(2) a:hover {
+  background-color: #fffdf8;
+  color: #decc94;
+}
